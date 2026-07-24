@@ -1,8 +1,9 @@
 import { useState } from 'react';
 import { useNavigate } from 'react-router-dom';
 import {
-  Users, Search, ChevronRight, Activity, ArrowUpRight, ArrowUpDown
+  Users, Search, Activity, ArrowUpRight, ArrowUpDown
 } from 'lucide-react';
+
 import { useApp } from '../contexts/AppContext';
 import { patients } from '../data/patients';
 import Layout from '../components/layout/Layout';
@@ -222,6 +223,9 @@ export default function DoctorDashboard() {
             </table>
           </div>
         </div>
+      </div>
+    </Layout>
   );
 }
+
 

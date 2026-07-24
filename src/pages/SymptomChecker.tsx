@@ -3,7 +3,8 @@ import {
   Search, X, Zap, Brain, MapPin, Star, Clock, Phone, AlertTriangle,
   CheckCircle, Filter, ChevronDown, Calendar, ArrowRight, Download,
   Printer, Pill, Thermometer, Activity, TrendingUp, ExternalLink,
-  ShieldAlert, Sparkles, FileText, Heart, Info, RefreshCw
+  ShieldAlert, Sparkles, FileText, Heart, Check, RefreshCw
+
 } from 'lucide-react';
 import {
   ResponsiveContainer, BarChart, Bar, LineChart, Line, AreaChart, Area,
@@ -759,7 +760,8 @@ export default function SymptomChecker() {
                         <YAxis domain={[0, 100]} stroke="#64748b" tick={{ fontSize: 10 }} unit="%" />
                         <Tooltip
                           contentStyle={{ backgroundColor: '#0f172a', borderColor: '#334155', borderRadius: '8px', fontSize: '11px' }}
-                          formatter={(val: any, name: any, item: any) => [`${val}% Recovery (${item.payload.phase})`, 'Status']}
+                          formatter={(val: any, _name: any, item: any) => [`${val}% Recovery (${item.payload.phase})`, 'Status']}
+
                         />
                         <Area type="monotone" dataKey="recovery" stroke="#10b981" strokeWidth={2.5} fillOpacity={1} fill="url(#recoveryGradient)" />
                       </AreaChart>
